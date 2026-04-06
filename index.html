@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blaziken Technologies — AI-Native Software Studio</title>
+  <meta name="description" content="We build AI-native software that scales. 100% AI-augmented team from Mumbai, India." />
+  <link rel="icon" type="image/svg+xml" href="/logo dark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ====== PRELOADER ====== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-center">
+      <div class="pre-ring pre-ring-1"></div>
+      <div class="pre-ring pre-ring-2"></div>
+      <div class="pre-ring pre-ring-3"></div>
+      <div class="pre-logo" id="preLogo">
+        <img src="/logo dark.svg" alt="Blaziken" />
+      </div>
+    </div>
+    <div class="pre-word" id="preWord">Blaziken</div>
+    <div class="preloader-slices">
+      <div class="preloader-slice"></div>
+      <div class="preloader-slice"></div>
+      <div class="preloader-slice"></div>
+      <div class="preloader-slice"></div>
+      <div class="preloader-slice"></div>
+    </div>
+  </div>
+
+  <!-- ====== CURSOR ====== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav-logo">
+      <img src="/logo dark.svg" alt="Blaziken" />
+      <span class="nav-logo-text">Blaziken</span>
+    </a>
+    <nav class="nav-menu">
+      <a href="#services" class="nav-item">Services</a>
+      <a href="#team" class="nav-item">Team</a>
+      <a href="#works" class="nav-item">Works</a>
+    </nav>
+    <a href="#contact" class="nav-contact-btn">Contact</a>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <!-- Top info row -->
+    <div class="hero-info-row">
+      <div class="hero-info-left" data-hero-anim>
+        <p class="hero-label">Our engineering philosophy</p>
+        <p class="hero-desc">We approach software through AI-native<br/>systems and human craft.</p>
+        <p class="hero-desc">Every product we ship carries clarity,<br/>intelligence, and quiet confidence. That's how<br/>we build — and it works.</p>
+      </div>
+      <div class="hero-info-right" data-hero-anim>
+        <p class="hero-location">Based in Mumbai · Worldwide <span class="hero-time" id="heroTime"></span></p>
+        <p class="hero-founded">Founded in India <span class="heart">♥</span></p>
+        <div class="hero-available">
+          <span class="cta-dot"></span>
+          <span>Available for new projects</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Giant Title -->
+    <h1 class="hero-giant-title" data-split-lines>
+      Intelligence as balance between systems and emotion
+    </h1>
+
+    <!-- Bottom row -->
+    <div class="hero-bottom-row">
+      <div class="hero-bottom-image" data-hero-anim>
+        <div class="hero-thumb">
+          <div class="thumb-grid">
+            <div class="th-cell"></div><div class="th-cell accent-bg"></div><div class="th-cell"></div>
+            <div class="th-cell accent-bg"></div><div class="th-cell"></div><div class="th-cell accent-bg"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom-center" data-hero-anim>
+        <p>Let's build something that thinks.</p>
+        <a href="#contact" class="hero-start-link">
+          <span>Start a project</span>
+          <span class="start-arrow">→</span>
+        </a>
+      </div>
+      <div class="hero-bottom-right" data-hero-anim>
+        <span class="hero-pref">Practices</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="about-reveal-text" data-word-reveal>
+        Established in 2024, Blaziken Technologies is an AI-native software studio that builds
+        intelligent systems for businesses ready to evolve. We approach every project through
+        the lens of artificial intelligence — not as an afterthought, but as a foundation.
+        With 15 minds working across engineering, design, and product, we turn complex problems
+        into elegant, scalable software.
+      </h2>
+
+      <div class="philosophy-accordion">
+        <div class="phil-item active" data-phil>
+          <div class="phil-header">
+            <span class="phil-num mono">01</span>
+            <h3 class="phil-title">Understand</h3>
+          </div>
+          <div class="phil-body">
+            <p>We dive deep into your problem space, users, and business context before writing a single line of code.</p>
+            <div class="phil-progress"><div class="phil-progress-fill"></div></div>
+          </div>
+        </div>
+        <div class="phil-item" data-phil>
+          <div class="phil-header">
+            <span class="phil-num mono">02</span>
+            <h3 class="phil-title">Distill</h3>
+          </div>
+          <div class="phil-body">
+            <p>We strip away the noise — keeping only what matters. Clarity in thought leads to clarity in product.</p>
+            <div class="phil-progress"><div class="phil-progress-fill"></div></div>
+          </div>
+        </div>
+        <div class="phil-item" data-phil>
+          <div class="phil-header">
+            <span class="phil-num mono">03</span>
+            <h3 class="phil-title">Build</h3>
+          </div>
+          <div class="phil-body">
+            <p>AI-augmented engineering with rigorous testing, code review, and continuous delivery at every step.</p>
+            <div class="phil-progress"><div class="phil-progress-fill"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== SERVICES — Stacking Cards ====== -->
+  <section class="services-stack" id="services">
+    <div class="services-stack-inner" id="servicesStack">
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">AI Systems</h2>
+            <span class="svc-card-num">01</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>LLM pipelines, RAG architectures, agentic workflows, and custom models tailored for your domain. We start by mapping your data landscape and identifying where intelligence creates leverage.</p>
+              <p>Our models are built to integrate — not sit in isolation. We connect AI into your existing stack so it augments real workflows, reduces manual overhead, and gets smarter over time.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>LLM Integration</span>
+              <span>RAG Pipelines</span>
+              <span>Agentic AI</span>
+              <span>Custom Models</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss AI systems <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">Automation</h2>
+            <span class="svc-card-num">02</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>Workflow orchestration, process automation, and intelligent pipelines that eliminate manual bottlenecks. We map your operations end-to-end to find where automation creates the biggest impact.</p>
+              <p>From document processing to multi-step approval chains, we build systems that run reliably in the background — freeing your team to focus on work that actually needs human judgment.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>Workflow Engine</span>
+              <span>Process Mining</span>
+              <span>RPA</span>
+              <span>Integration APIs</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss automation <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">Web Platforms</h2>
+            <span class="svc-card-num">03</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>Full-stack applications using modern frameworks — from MVPs to enterprise-grade systems. We focus on structure, performance, and clean implementation from day one.</p>
+              <p>By combining scalable architecture with thoughtful design systems, we create platforms that feel fast, accessible, and intuitive — built to grow without technical debt.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>React / Next.js</span>
+              <span>Node / Python</span>
+              <span>Scalable APIs</span>
+              <span>Design Systems</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss web platforms <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">Mobile Apps</h2>
+            <span class="svc-card-num">04</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>Cross-platform mobile experiences with native performance and intuitive interfaces. We focus on smooth gestures, pixel-perfect UI, and offline-first architecture.</p>
+              <p>From concept to App Store, we handle architecture, implementation, and optimization — delivering apps that users love and businesses can scale without rewriting.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>React Native</span>
+              <span>Flutter</span>
+              <span>iOS / Android</span>
+              <span>Offline-First</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss mobile <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">Data Intelligence</h2>
+            <span class="svc-card-num">05</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>Real-time analytics, data warehousing, and AI-powered insights that drive decisions. We design data flows that surface what matters, when it matters.</p>
+              <p>From ingestion to visualization, every layer is built for speed and reliability — so your team operates on evidence, not guesswork. Dashboards that actually get used.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>ETL Pipelines</span>
+              <span>Data Lakes</span>
+              <span>BI Dashboards</span>
+              <span>Predictive Models</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss data <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="svc-card" data-svc-card>
+        <div class="svc-card-content">
+          <div class="svc-card-top">
+            <h2 class="svc-card-title">Cloud & DevOps</h2>
+            <span class="svc-card-num">06</span>
+          </div>
+          <div class="svc-card-body">
+            <div class="svc-card-label">Approach</div>
+            <div class="svc-card-cols">
+              <p>AWS infrastructure, CI/CD pipelines, containerization, and pay-as-you-go scalability. We engineer environments for confidence and zero downtime.</p>
+              <p>By combining infrastructure-as-code with robust monitoring and observability, we create systems that scale seamlessly, recover gracefully, and cost only what they should.</p>
+            </div>
+            <div class="svc-card-tags">
+              <span>AWS / GCP</span>
+              <span>Docker / K8s</span>
+              <span>CI/CD</span>
+              <span>Monitoring</span>
+            </div>
+          </div>
+          <div class="svc-card-footer">
+            <a href="#contact" class="svc-card-link">Discuss cloud <span>→</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====== WORKS ====== -->
+  <section class="works" id="works">
+    <div class="works-pin-wrap" id="worksPinWrap">
+    <div class="works-inner">
+      <!-- Left Panel — project details -->
+      <div class="works-left">
+        <div class="works-detail" id="worksDetail">
+          <!-- Image area -->
+          <div class="works-image" id="worksImage">
+            <div class="works-image-placeholder project-img-1 active" data-project-img="0">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-chart">
+                    <div class="chart-bar" style="height:60%"></div>
+                    <div class="chart-bar" style="height:85%"></div>
+                    <div class="chart-bar" style="height:45%"></div>
+                    <div class="chart-bar" style="height:91%"></div>
+                    <div class="chart-bar" style="height:70%"></div>
+                    <div class="chart-bar" style="height:55%"></div>
+                  </div>
+                  <div class="mockup-stat-row">
+                    <span class="mockup-big-num">91%</span>
+                    <span class="mockup-small-text">Accuracy</span>
+                  </div>
+                </div>
+              </div>
+              <span class="img-label">Survey Insights Engine</span>
+            </div>
+            <div class="works-image-placeholder project-img-2" data-project-img="1">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-waveform">
+                    <div class="wave-line" style="height:30%"></div>
+                    <div class="wave-line" style="height:80%"></div>
+                    <div class="wave-line" style="height:50%"></div>
+                    <div class="wave-line" style="height:95%"></div>
+                    <div class="wave-line" style="height:40%"></div>
+                    <div class="wave-line" style="height:70%"></div>
+                    <div class="wave-line" style="height:55%"></div>
+                    <div class="wave-line" style="height:85%"></div>
+                    <div class="wave-line" style="height:35%"></div>
+                    <div class="wave-line" style="height:60%"></div>
+                  </div>
+                  <div class="mockup-stat-row">
+                    <span class="mockup-big-num">200+</span>
+                    <span class="mockup-small-text">Calls/week</span>
+                  </div>
+                </div>
+              </div>
+              <span class="img-label">Sales Call Analyzer</span>
+            </div>
+            <div class="works-image-placeholder project-img-3" data-project-img="2">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-grid-ui">
+                    <div class="grid-card"></div>
+                    <div class="grid-card"></div>
+                    <div class="grid-card"></div>
+                    <div class="grid-card"></div>
+                    <div class="grid-card"></div>
+                    <div class="grid-card"></div>
+                  </div>
+                  <div class="mockup-stat-row">
+                    <span class="mockup-big-num">1K+</span>
+                    <span class="mockup-small-text">Questions/mo</span>
+                  </div>
+                </div>
+              </div>
+              <span class="img-label">MCQ Platform</span>
+            </div>
+            <div class="works-image-placeholder project-img-4" data-project-img="3">
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-brand-grid">
+                    <div class="brand-block"></div>
+                    <div class="brand-block wide"></div>
+                    <div class="brand-block"></div>
+                    <div class="brand-block wide"></div>
+                    <div class="brand-block"></div>
+                    <div class="brand-block"></div>
+                  </div>
+                  <div class="mockup-stat-row">
+                    <span class="mockup-big-num">3K+</span>
+                    <span class="mockup-small-text">Assets</span>
+                  </div>
+                </div>
+              </div>
+              <span class="img-label">Brand Asset Generator</span>
+            </div>
+          </div>
+
+          <!-- Project info -->
+          <div class="works-info">
+            <div class="works-info-row">
+              <span class="works-info-label">Overview</span>
+              <p class="works-info-text" id="worksOverview">AI-powered analysis of open-ended survey responses. We built the classification engine, dashboard, and reporting layer — achieving 91% accuracy across diverse datasets.</p>
+            </div>
+            <div class="works-info-row">
+              <span class="works-info-label">Tags</span>
+              <p class="works-info-text" id="worksTags">Machine Learning<br/>Data Analytics</p>
+            </div>
+            <div class="works-info-row">
+              <span class="works-info-label">Industry</span>
+              <p class="works-info-text" id="worksIndustry">Artificial Intelligence<br/>SaaS</p>
+            </div>
+            <div class="works-info-row">
+              <span class="works-info-label">Client</span>
+              <p class="works-info-text" id="worksClient">Survey Insights Engine</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel — project name list -->
+      <div class="works-right">
+        <span class="works-year-display" id="worksYearDisplay">2024</span>
+        <div class="works-name-list" id="worksNameList">
+          <div class="works-name active" data-project-index="0">
+            <h3>Survey Insights<br/>Engine</h3>
+          </div>
+          <div class="works-name" data-project-index="1">
+            <h3>Sales Call<br/>Analyzer</h3>
+          </div>
+          <div class="works-name" data-project-index="2">
+            <h3>MCQ<br/>Platform</h3>
+          </div>
+          <div class="works-name" data-project-index="3">
+            <h3>Brand Asset<br/>Generator</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ====== PRACTICES — Rotating wheel ====== -->
+  <section class="practices-section" id="practices">
+    <div class="practices-pin" id="practicesPin">
+      <!-- Left — rotating wheel -->
+      <div class="practices-left">
+        <div class="practices-wheel" id="practicesWheel">
+          <svg viewBox="0 0 300 300" class="wheel-svg">
+            <!-- Outer ring -->
+            <circle cx="150" cy="150" r="140" stroke="rgba(139,92,246,0.15)" stroke-width="1" fill="none"/>
+            <!-- Inner ring -->
+            <circle cx="150" cy="150" r="90" stroke="rgba(139,92,246,0.1)" stroke-width="1" fill="none"/>
+            <!-- Cross lines -->
+            <line x1="150" y1="5" x2="150" y2="295" stroke="rgba(139,92,246,0.08)" stroke-width="1"/>
+            <line x1="5" y1="150" x2="295" y2="150" stroke="rgba(139,92,246,0.08)" stroke-width="1"/>
+            <!-- Diagonal lines -->
+            <line x1="45" y1="45" x2="255" y2="255" stroke="rgba(139,92,246,0.05)" stroke-width="1"/>
+            <line x1="255" y1="45" x2="45" y2="255" stroke="rgba(139,92,246,0.05)" stroke-width="1"/>
+            <!-- Tick marks around outer ring -->
+            <g stroke="rgba(139,92,246,0.2)" stroke-width="1">
+              <line x1="150" y1="10" x2="150" y2="25"/>
+              <line x1="150" y1="275" x2="150" y2="290"/>
+              <line x1="10" y1="150" x2="25" y2="150"/>
+              <line x1="275" y1="150" x2="290" y2="150"/>
+            </g>
+            <!-- Center dot -->
+            <circle cx="150" cy="150" r="3" fill="rgba(139,92,246,0.5)"/>
+            <!-- Rotating indicator line -->
+            <line class="wheel-indicator" x1="150" y1="150" x2="150" y2="20" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <!-- Labels on wheel -->
+          <span class="wheel-label wl-top">[ 01 ]</span>
+          <span class="wheel-label wl-right">[ 02 ]</span>
+          <span class="wheel-label wl-bottom">[ 03 ]</span>
+          <span class="wheel-label wl-left-bottom">[ 04 ]</span>
+          <span class="wheel-label wl-left">[ 05 ]</span>
+        </div>
+        <div class="practices-bottom-left">
+          <span class="mono">Scroll</span>
+          <h2 class="practices-title">World Class<br/>Practices</h2>
+        </div>
+      </div>
+
+      <!-- Right — practice items -->
+      <div class="practices-right">
+        <div class="practice-item" data-practice="0">
+          <span class="practice-num mono">[ 01 ]</span>
+          <h3 class="practice-name">Agentic Coding</h3>
+          <p class="practice-desc">AI pair-programming with autonomous agents that write, test, and review code. Every engineer ships with an AI co-pilot — accelerating delivery without sacrificing quality.</p>
+        </div>
+        <div class="practice-item" data-practice="1">
+          <span class="practice-num mono">[ 02 ]</span>
+          <h3 class="practice-name">Test-Driven Development</h3>
+          <p class="practice-desc">Tests come first. We write failing tests before writing code — ensuring every feature is verified, every edge case is covered, and regressions are caught instantly.</p>
+        </div>
+        <div class="practice-item" data-practice="2">
+          <span class="practice-num mono">[ 03 ]</span>
+          <h3 class="practice-name">Code Review</h3>
+          <p class="practice-desc">Every pull request is reviewed by peers and AI. We catch bugs, enforce patterns, and share knowledge — keeping the codebase clean and the team aligned.</p>
+        </div>
+        <div class="practice-item" data-practice="3">
+          <span class="practice-num mono">[ 04 ]</span>
+          <h3 class="practice-name">Modular Architecture</h3>
+          <p class="practice-desc">Systems built as composable modules — easy to test, easy to replace, easy to scale. No monoliths, no spaghetti, no tech debt that compounds.</p>
+        </div>
+        <div class="practice-item" data-practice="4">
+          <span class="practice-num mono">[ 05 ]</span>
+          <h3 class="practice-name">CI/CD & Observability</h3>
+          <p class="practice-desc">Automated pipelines from commit to production. Real-time monitoring, structured logging, and alerting — so issues are caught before users notice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TEAM ====== -->
+  <section class="section team" id="team">
+    <div class="team-inner">
+      <!-- Top area -->
+      <div class="team-top">
+        <h2 class="team-big-title" data-split-lines>Team made visible</h2>
+        <div class="team-descriptions">
+          <div class="team-desc-block" data-reveal>
+            <p><strong>Small team. Clear intent.</strong></p>
+          </div>
+          <div class="team-desc-block" data-reveal>
+            <p>An open view into a studio built on craft. 15 minds — engineers, designers, and product thinkers — expressed through clarity and conviction.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom area — role numbers -->
+      <div class="team-bottom">
+        <div class="team-stats-row">
+          <div class="team-stat" data-reveal>
+            <span class="team-stat-num">11</span>
+            <span class="team-stat-label">Engineers</span>
+            <p>Full-stack developers fluent in Django, React, AWS, and AI/ML. Every engineer owns features end-to-end.</p>
+          </div>
+          <div class="team-stat" data-reveal>
+            <span class="team-stat-num">2</span>
+            <span class="team-stat-label">Designers</span>
+            <p>Design engineers who code. They prototype in React, understand system constraints, and ship polished UIs.</p>
+          </div>
+          <div class="team-stat" data-reveal>
+            <span class="team-stat-num">2</span>
+            <span class="team-stat-label">Product Managers</span>
+            <p>Technical PMs who review pull requests, write SQL queries, and debug production issues alongside engineers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT — Darknode-style expanding block ====== -->
+  <section class="contact-section" id="contact">
+    <div class="contact-pin" id="contactPin">
+      <!-- Dark layer — headline text -->
+      <div class="contact-dark-layer">
+        <h2 class="contact-headline">Let's build<br/>what's next.</h2>
+      </div>
+
+      <!-- Cream expanding layer — form sits inside -->
+      <div class="contact-expand" id="contactExpand">
+        <div class="contact-form-inner">
+          <div class="contact-form">
+            <h3>Start a conversation</h3>
+            <div class="form-row">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" />
+            </div>
+            <div class="form-row">
+              <label>Email</label>
+              <input type="email" placeholder="you@company.com" />
+            </div>
+            <div class="form-row">
+              <label>Company</label>
+              <input type="text" placeholder="Your company" />
+            </div>
+            <div class="form-row">
+              <label>Tell us about your project</label>
+              <textarea placeholder="What are you looking to build?"></textarea>
+            </div>
+            <button class="form-submit">Send message <span>→</span></button>
+            <div class="form-info">
+              <a href="mailto:dev@blaziken.in">dev@blaziken.in</a>
+              <a href="tel:+917000065346">+91 70000 65346</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <!-- Column 1 — Contact -->
+      <div class="footer-col" data-reveal>
+        <h4 class="footer-col-title">Contact</h4>
+        <a href="mailto:dev@blaziken.in" class="footer-link">dev@blaziken.in</a>
+        <div class="footer-socials">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="footer-link">Twitter</a>
+        </div>
+      </div>
+
+      <!-- Column 2 — Navigation -->
+      <div class="footer-col" data-reveal>
+        <h4 class="footer-col-title">Navigation</h4>
+        <div class="footer-nav-grid">
+          <div>
+            <a href="#services" class="footer-link">Services</a>
+            <a href="#works" class="footer-link">Works</a>
+            <a href="#team" class="footer-link">Team</a>
+          </div>
+          <div>
+            <a href="#about" class="footer-link">About</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3 — Studio Note -->
+      <div class="footer-col" data-reveal>
+        <h4 class="footer-col-title">From Us</h4>
+        <p class="footer-note">This space brings together work we've done and work we're currently doing, along with our processes and how we think about individual projects. If it feels right, this can be the starting point.</p>
+        <div class="footer-legal">
+          <a href="/terms" class="footer-link">Terms & Conditions</a>
+          <a href="/privacy" class="footer-link">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Giant brand name -->
+    <div class="footer-brand">
+      <h2 class="footer-brand-text" data-split-lines>Blaziken</h2>
+      <div class="footer-brand-row">
+        <span class="footer-copyright">&copy; 2025 Blaziken Technologies. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
